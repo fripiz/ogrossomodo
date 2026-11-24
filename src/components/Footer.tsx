@@ -50,6 +50,17 @@ export default async function Footer() {
       </div>
       <p className="border-t border-cream/10 px-4 py-4 text-center text-xs text-cream/60">
         © {new Date().getFullYear()} {site.name}
+        <span className="mt-1 block text-[11px] text-cream/50">
+          Site réalisé par{" "}
+          <a
+            href="https://www.identitestudio.com"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 hover:text-mustard"
+          >
+            Identité Studio<span className="sr-only"> (nouvel onglet)</span>
+          </a>
+        </span>
       </p>
     </footer>
   );

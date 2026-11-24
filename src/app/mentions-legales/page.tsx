@@ -41,6 +41,15 @@ export default function MentionsLegalesPage() {
         <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>
       </p>
 
+      <h2>Conception et réalisation</h2>
+      <p>
+        Site conçu et développé par{" "}
+        <a href="https://www.identitestudio.com" target="_blank" rel="noopener">
+          Identité Studio
+        </a>
+        .
+      </p>
+
       <h2>Propriété intellectuelle</h2>
       <p>
         L&apos;ensemble des contenus présents sur ce site (textes, images, logos,
