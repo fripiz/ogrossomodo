@@ -29,8 +29,8 @@ export default function ConfidentialitePage() {
         <li>Contenu du message</li>
       </ul>
       <p>
-        Les messages sont transmis à l&apos;équipe d&apos;Ogrossomodo via FidélityApp (Jules
-        Pigner), l&apos;outil de gestion de la guinguette, avec ses prestataires Supabase
+        Les messages sont transmis à l&apos;équipe d&apos;Ogrossomodo via FidélityApp (Laurent
+        Pigner EI, SIRET 915 196 943 00020), l&apos;outil de gestion de la guinguette, avec ses prestataires Supabase
         (base de données) et Resend (envoi des e-mails).
       </p>
 
